@@ -6,5 +6,7 @@ Here is my documentation.
 ---| ---| ---| ---
 
 [onuohavictoria07@gmail.com](mailto:onuohavictoria07@gail.com)
-![my documentary picuture](https://github.com/ivee14/user-assistance-victoria/blob/main/Ellipse%205.png)
+
+
+![light image](https://github.com/ivee14/user-assistance-victoria/blob/main/Rectangle%2016.png)
 
