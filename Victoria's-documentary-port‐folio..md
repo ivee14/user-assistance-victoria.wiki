@@ -11,6 +11,7 @@ Here is my documentation.
 
 [onuohavictoria07@gmail.com](mailto:onuohavictoria07@gail.com)
 
+![checkbox](https://github.com/ivee14/user-assistance-victoria/blob/main/1200px-Green_tick_pointed.svg.png)
 
 ![light image](https://github.com/ivee14/user-assistance-victoria/blob/main/Rectangle%2016.png)
 
